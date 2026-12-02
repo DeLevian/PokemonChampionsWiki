@@ -1,0 +1,14 @@
+POKÉMON CHAMPIONS — ABILITÀ (M-D / v1.3.0)
+Nome italiano: Velenimpeto
+Nome inglese canonico: Toxic Boost
+Operazione: add
+Disponibile in Champions: true
+Descrizione inglese: While this Pokemon is poisoned, the power of its physical attacks is multiplied by 2.
+Descrizione italiana: Se il Pokémon è avvelenato, la potenza delle sue mosse fisiche raddoppia (×2 in Champions).
+Pokémon associati:
+- Zangoose
+
+FONTI
+- showdown-champions-data: dati tecnici e descrizione inglese
+- serebii-mega-and-new-abilities: conferma abilità in Champions
+- pokeapi-localizations: nome e descrizione italiana

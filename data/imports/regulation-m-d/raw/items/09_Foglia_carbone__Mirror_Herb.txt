@@ -1,0 +1,12 @@
+POKÉMON CHAMPIONS — STRUMENTO (M-D / v1.3.0)
+Nome italiano: Foglia carbone
+Nome inglese canonico: Mirror Herb
+Categoria: Strumento tenuto
+Disponibile in Champions: true
+Consumabile: true
+Descrizione inglese: When an opposing Pokemon raises a stat stage, the holder copies it. Single use.
+Descrizione italiana: Strumento monouso da dare a un Pokémon. Permette di fare propri gli aumenti di statistiche di un Pokémon avversario.
+Sprite: FALLBACK
+
+NOTE
+- Sprite specifico non presente in data/sprites/items/: il frontend usa il segnaposto.

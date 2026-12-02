@@ -1,0 +1,110 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Grumpig
+Nome inglese canonico: Grumpig
+Numero Pokédex: 326
+Forma: Base
+
+TIPI
+- Psychic
+
+STATISTICHE BASE
+HP: 80
+Attack: 45
+Defense: 65
+Special Attack: 90
+Special Defense: 110
+Speed: 80
+Total: 470
+
+ABILITÀ
+- Slot 0: Thick Fat
+- Slot 1: Own Tempo
+- Slot H: Gluttony
+
+LEARNSET (83 mosse)
+- Ally Switch
+- Amnesia
+- Belch
+- Body Press
+- Body Slam
+- Bounce
+- Brick Break
+- Bulldoze
+- Calm Mind
+- Charge Beam
+- Chilling Water
+- Confuse Ray
+- Dazzling Gleam
+- Dig
+- Drain Punch
+- Earth Power
+- Encore
+- Endeavor
+- Endure
+- Energy Ball
+- Expanding Force
+- Extrasensory
+- Facade
+- Fire Punch
+- Flash Cannon
+- Fling
+- Focus Blast
+- Focus Punch
+- Future Sight
+- Giga Impact
+- Grass Knot
+- Helping Hand
+- Hyper Beam
+- Hyper Voice
+- Hypnosis
+- Ice Punch
+- Icy Wind
+- Imprison
+- Iron Tail
+- Light Screen
+- Low Kick
+- Low Sweep
+- Lunge
+- Mirror Coat
+- Mud Shot
+- Mud-Slap
+- Nasty Plot
+- Night Shade
+- Payback
+- Power Gem
+- Protect
+- Psych Up
+- Psychic
+- Psychic Noise
+- Psychic Terrain
+- Psyshock
+- Rain Dance
+- Reflect
+- Rest
+- Round
+- Seed Bomb
+- Shadow Ball
+- Simple Beam
+- Skill Swap
+- Sleep Talk
+- Snarl
+- Snore
+- Snowscape
+- Stomping Tantrum
+- Stored Power
+- Substitute
+- Sunny Day
+- Taunt
+- Teeter Dance
+- Thief
+- Thunder Punch
+- Thunder Wave
+- Trailblaze
+- Trick
+- Trick Room
+- Uproar
+- Whirlwind
+- Zen Headbutt
+
+ASSET
+Artwork suggerito: Grumpig.png

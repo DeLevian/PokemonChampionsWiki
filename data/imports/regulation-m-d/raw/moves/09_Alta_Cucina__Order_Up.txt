@@ -1,0 +1,16 @@
+POKÉMON CHAMPIONS — MOSSA (M-D / v1.3.0)
+Nome italiano: Alta Cucina
+Nome inglese canonico: Order Up
+Tipo: Dragon
+Categoria: Physical
+Potenza: 80
+Precisione: 100
+PP: 12
+Priorità: 0
+Bersaglio: normal
+Disponibile in Champions: true
+Descrizione inglese: If an ally Tatsugiri has activated its Commander Ability, this move raises the user's Attack by 1 stage if the Tatsugiri is Curly Form, Defense by 1 stage if Droopy Form, or Speed by 1 stage if Stretchy Form. The effect happens even if the Tatsugiri that activated the effect has since fainted.
+Descrizione italiana: Se il Pokémon ha un Tatsugiri in bocca, questa mossa aumenta una sua statistica in base alla forma di Tatsugiri.
+
+NOTE
+- Nessuna.

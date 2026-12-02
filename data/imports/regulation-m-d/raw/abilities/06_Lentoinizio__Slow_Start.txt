@@ -1,0 +1,14 @@
+POKÉMON CHAMPIONS — ABILITÀ (M-D / v1.3.0)
+Nome italiano: Lentoinizio
+Nome inglese canonico: Slow Start
+Operazione: add
+Disponibile in Champions: true
+Descrizione inglese: On switch-in, this Pokemon's Attack and Speed are halved for 5 turns.
+Descrizione italiana: Dimezza per cinque turni l’Attacco e la Velocità.
+Pokémon associati:
+- Regigigas
+
+FONTI
+- showdown-champions-data: dati tecnici e descrizione inglese
+- serebii-mega-and-new-abilities: conferma abilità in Champions
+- pokeapi-localizations: nome e descrizione italiana

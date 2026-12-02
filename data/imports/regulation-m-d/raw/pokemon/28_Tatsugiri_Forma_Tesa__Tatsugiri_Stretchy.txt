@@ -1,0 +1,59 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Tatsugiri (Forma Tesa)
+Nome inglese canonico: Tatsugiri Stretchy
+Numero Pokédex: 978
+Forma: Base
+
+TIPI
+- Dragon
+- Water
+
+STATISTICHE BASE
+HP: 68
+Attack: 50
+Defense: 60
+Special Attack: 120
+Special Defense: 95
+Speed: 82
+Total: 475
+
+ABILITÀ
+- Slot 0: Commander
+- Slot H: Storm Drain
+
+LEARNSET (32 mosse)
+- Baton Pass
+- Chilling Water
+- Counter
+- Draco Meteor
+- Dragon Cheer
+- Dragon Dance
+- Dragon Pulse
+- Endure
+- Facade
+- Giga Impact
+- Helping Hand
+- Hydro Pump
+- Hyper Beam
+- Icy Wind
+- Lunge
+- Memento
+- Mirror Coat
+- Muddy Water
+- Nasty Plot
+- Outrage
+- Protect
+- Rain Dance
+- Rapid Spin
+- Rest
+- Sleep Talk
+- Soak
+- Substitute
+- Surf
+- Taunt
+- Triple Axel
+- Water Pulse
+- Whirlpool
+
+ASSET
+Artwork suggerito: Tatsugiri Stretchy.png

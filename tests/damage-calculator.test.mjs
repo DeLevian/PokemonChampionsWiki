@@ -101,3 +101,13 @@ test('combina correttamente i tipi del difensore', () => {
     assert.equal(getTypeEffectiveness('fire', ['grass', 'steel'], chart), 4);
     assert.equal(getTypeEffectiveness('fire', ['water'], chart), 0.5);
 });
+
+test('gestisce i modificatori di statistiche di Choice Band, Choice Specs, Assault Vest e Transistor', () => {
+    const baseAtk = calculateChampionStat(130, 32, 1.1);
+    const choiceAtk = pokeRound(baseAtk * 1.5);
+    const transistorAtk = pokeRound(baseAtk * 5325 / 4096);
+    assert.equal(choiceAtk, 300);
+    assert.equal(transistorAtk, 260);
+    const rolls = calculateChampionDamage({ ...baseOptions, attack: choiceAtk, defense: pokeRound(120 * 1.5) });
+    assert.deepEqual([rolls[0], rolls.at(-1)], [63, 75]);
+});

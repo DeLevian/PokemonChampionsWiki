@@ -1,0 +1,13 @@
+POKÉMON CHAMPIONS — STRUMENTO (M-D / v1.3.0)
+Nome italiano: Tatsugirite
+Nome inglese canonico: Tatsugirinite
+Categoria: Megapietra
+Disponibile in Champions: true
+Consumabile: false
+Descrizione inglese: If held by a Tatsugiri, this item allows it to Mega Evolve in battle.
+Descrizione italiana: If held by a Tatsugiri, this item allows it to Mega Evolve in battle.
+Sprite: FALLBACK
+
+NOTE
+- Sprite specifico non presente in data/sprites/items/: il frontend usa il segnaposto.
+- PokéAPI usa la localizzazione ufficiale Z-A Tatsugirite.

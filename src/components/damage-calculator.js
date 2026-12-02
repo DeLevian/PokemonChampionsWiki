@@ -35,14 +35,15 @@ const RESIST_BERRIES = {
 };
 const SUPPORTED_ITEMS = new Set([
     ...Object.keys(TYPE_ITEMS), ...Object.keys(RESIST_BERRIES),
-    'Air Balloon', 'Chilan Berry', 'Expert Belt', 'Life Orb', 'Muscle Band', 'Wise Glasses'
+    'Air Balloon', 'Assault Vest', 'Chilan Berry', 'Choice Band', 'Choice Specs',
+    'Expert Belt', 'Life Orb', 'Muscle Band', 'Wise Glasses'
 ]);
 const SPECIAL_CASES = new Set([
     'Body Press', 'Foul Play', 'Psyshock', 'Psystrike', 'Secret Sword',
     'Stored Power', 'Power Trip', 'Electro Ball', 'Gyro Ball', 'Grass Knot',
     'Low Kick', 'Heavy Slam', 'Heat Crash', 'Facade', 'Brine', 'Hex',
-    'Reversal', 'Flail', 'Eruption', 'Water Spout', 'Crush Grip', 'Wring Out',
-    'Tera Blast', 'Photon Geyser', 'Shell Side Arm'
+    'Reversal', 'Flail', 'Eruption', 'Water Spout', 'Dragon Energy',
+    'Crush Grip', 'Wring Out', 'Tera Blast', 'Photon Geyser', 'Shell Side Arm'
 ]);
 
 function escapeHtml(value) {
@@ -352,6 +353,23 @@ export class DamageCalculatorView {
         if (defenderAbility === 'Fur Coat' && move.category === 'Physical') {
             defense = pokeRound(defense * 2);
             modifiers.push('Foltopelo ×2 Difesa');
+        }
+        if (attackerAbility === 'Transistor' && moveType === 'electric') {
+            attack = pokeRound(attack * 5325 / 4096);
+            modifiers.push('Transistor ×1,3 Elettro');
+        }
+        if (attackerAbility === "Dragon's Maw" && moveType === 'dragon') {
+            attack = pokeRound(attack * 1.5);
+            modifiers.push('Dragomascelle ×1,5 Drago');
+        }
+        if ((attackerItem === 'Choice Band' && move.category === 'Physical') ||
+            (attackerItem === 'Choice Specs' && move.category === 'Special')) {
+            attack = pokeRound(attack * 1.5);
+            modifiers.push(`${attackerItem === 'Choice Band' ? 'Bendascelta' : 'Lentiscelta'} ×1,5`);
+        }
+        if (defenderItem === 'Assault Vest' && move.category === 'Special') {
+            defense = pokeRound(defense * 1.5);
+            modifiers.push('Corpetto assalto ×1,5 Difesa Speciale');
         }
         if (attackerAbility === 'Tinted Lens' && effectiveness > 0 && effectiveness < 1) {
             finalModifiers.push(2);

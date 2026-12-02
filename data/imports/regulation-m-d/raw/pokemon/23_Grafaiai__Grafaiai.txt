@@ -1,0 +1,83 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Grafaiai
+Nome inglese canonico: Grafaiai
+Numero Pokédex: 945
+Forma: Base
+
+TIPI
+- Poison
+- Normal
+
+STATISTICHE BASE
+HP: 63
+Attack: 95
+Defense: 65
+Special Attack: 80
+Special Defense: 72
+Speed: 110
+Total: 485
+
+ABILITÀ
+- Slot 0: Unburden
+- Slot 1: Poison Touch
+- Slot H: Prankster
+
+LEARNSET (55 mosse)
+- Acid Spray
+- Acrobatics
+- Baton Pass
+- Bite
+- Copycat
+- Cross Poison
+- Dig
+- Doodle
+- Double-Edge
+- Encore
+- Endeavor
+- Endure
+- Facade
+- Flatter
+- Fling
+- Foul Play
+- Giga Impact
+- Gunk Shot
+- Helping Hand
+- Knock Off
+- Low Kick
+- Low Sweep
+- Mud Shot
+- Mud-Slap
+- Nasty Plot
+- Parting Shot
+- Poison Fang
+- Poison Jab
+- Pounce
+- Protect
+- Psych Up
+- Rain Dance
+- Rest
+- Scary Face
+- Shadow Claw
+- Skitter Smack
+- Slash
+- Sleep Talk
+- Sludge Bomb
+- Sludge Wave
+- Substitute
+- Sunny Day
+- Super Fang
+- Swagger
+- Switcheroo
+- Swords Dance
+- Taunt
+- Thief
+- Throat Chop
+- Toxic
+- Toxic Spikes
+- Trailblaze
+- U-turn
+- Venoshock
+- X-Scissor
+
+ASSET
+Artwork suggerito: Grafaiai.png

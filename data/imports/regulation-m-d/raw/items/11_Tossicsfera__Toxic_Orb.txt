@@ -1,0 +1,12 @@
+POKÉMON CHAMPIONS — STRUMENTO (M-D / v1.3.0)
+Nome italiano: Tossicsfera
+Nome inglese canonico: Toxic Orb
+Categoria: Strumento tenuto
+Disponibile in Champions: true
+Consumabile: false
+Descrizione inglese: At the end of every turn, this item attempts to badly poison the holder.
+Descrizione italiana: Strumento da dare a un Pokémon. Sfera bizzarra che iperavvelena chi l’ha con sé in una lotta.
+Sprite: toxic-orb.png
+
+NOTE
+- Nessuna.

@@ -1,0 +1,16 @@
+POKÉMON CHAMPIONS — MOSSA (M-D / v1.3.0)
+Nome italiano: Alacciaio
+Nome inglese canonico: Steel Wing
+Tipo: Steel
+Categoria: Physical
+Potenza: 70
+Precisione: 100
+PP: 20
+Priorità: 0
+Bersaglio: normal
+Disponibile in Champions: true
+Descrizione inglese: Has a 10% chance to raise the user's Defense by 1 stage.
+Descrizione italiana: Il Pokémon ha il 10% di probabilità di aumentare di 1 grado la sua Difesa.
+
+NOTE
+- Patch 1.3.0: precisione aumentata da 90% a 100%.

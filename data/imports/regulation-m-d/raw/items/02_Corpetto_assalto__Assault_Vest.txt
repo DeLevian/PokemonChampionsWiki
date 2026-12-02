@@ -1,0 +1,12 @@
+POKÉMON CHAMPIONS — STRUMENTO (M-D / v1.3.0)
+Nome italiano: Corpetto assalto
+Nome inglese canonico: Assault Vest
+Categoria: Strumento tenuto
+Disponibile in Champions: true
+Consumabile: false
+Descrizione inglese: Holder's Sp. Def is 1.5x, but it can only select damaging moves.
+Descrizione italiana: Strumento da dare a un Pokémon. Questo corpetto aumenta la Difesa Speciale ma impedisce l’uso di mosse di stato.
+Sprite: assault-vest.png
+
+NOTE
+- Nessuna.

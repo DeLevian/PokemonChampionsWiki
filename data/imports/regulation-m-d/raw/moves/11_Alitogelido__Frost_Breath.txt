@@ -1,0 +1,16 @@
+POKÉMON CHAMPIONS — MOSSA (M-D / v1.3.0)
+Nome italiano: Alitogelido
+Nome inglese canonico: Frost Breath
+Tipo: Ice
+Categoria: Special
+Potenza: 60
+Precisione: 100
+PP: 12
+Priorità: 0
+Bersaglio: normal
+Disponibile in Champions: true
+Descrizione inglese: This move is always a critical hit unless the target is under the effect of Lucky Chant or has the Battle Armor or Shell Armor Abilities.
+Descrizione italiana: Questa mossa risulta sempre in un brutto colpo.
+
+NOTE
+- Patch 1.3.0: precisione aumentata da 90% a 100%.

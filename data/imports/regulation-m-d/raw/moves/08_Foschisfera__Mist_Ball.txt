@@ -1,0 +1,16 @@
+POKÉMON CHAMPIONS — MOSSA (M-D / v1.3.0)
+Nome italiano: Foschisfera
+Nome inglese canonico: Mist Ball
+Tipo: Psychic
+Categoria: Special
+Potenza: 95
+Precisione: 100
+PP: 8
+Priorità: 0
+Bersaglio: normal
+Disponibile in Champions: true
+Descrizione inglese: Has a 50% chance to lower the target's Special Attack by 1 stage.
+Descrizione italiana: Il Pokémon attacca avvolgendo il bersaglio in una sfera di nebbia. Può anche ridurne l’Attacco Speciale.
+
+NOTE
+- Nessuna.

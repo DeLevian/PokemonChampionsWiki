@@ -1,0 +1,82 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Virizion
+Nome inglese canonico: Virizion
+Numero Pokédex: 640
+Forma: Base
+
+TIPI
+- Grass
+- Fighting
+
+STATISTICHE BASE
+HP: 91
+Attack: 90
+Defense: 72
+Special Attack: 90
+Special Defense: 129
+Speed: 108
+Total: 580
+
+ABILITÀ
+- Slot 0: Justified
+
+LEARNSET (56 mosse)
+- Aerial Ace
+- Air Slash
+- Aura Sphere
+- Body Slam
+- Bounce
+- Brick Break
+- Bullet Seed
+- Calm Mind
+- Close Combat
+- Coaching
+- Double-Edge
+- Endure
+- Energy Ball
+- Facade
+- Focus Blast
+- Giga Drain
+- Giga Impact
+- Grass Knot
+- Grassy Glide
+- Helping Hand
+- Horn Leech
+- Hyper Beam
+- Leaf Blade
+- Leaf Storm
+- Light Screen
+- Megahorn
+- Protect
+- Psych Up
+- Quick Attack
+- Quick Guard
+- Reflect
+- Rest
+- Reversal
+- Roar
+- Round
+- Sacred Sword
+- Safeguard
+- Scary Face
+- Seed Bomb
+- Sleep Talk
+- Smart Strike
+- Snore
+- Solar Beam
+- Solar Blade
+- Stone Edge
+- Substitute
+- Sunny Day
+- Superpower
+- Swords Dance
+- Synthesis
+- Taunt
+- Trailblaze
+- Upper Hand
+- Vacuum Wave
+- X-Scissor
+- Zen Headbutt
+
+ASSET
+Artwork suggerito: Virizion.png

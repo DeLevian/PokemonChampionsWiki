@@ -2928,7 +2928,7 @@
     "name": "Dondozo"
   },
   "Tatsugiri Curly": {
-    "name": "Tatsugiri"
+    "name": "Tatsugiri (Forma Arcuata)"
   },
   "Annihilape": {
     "name": "Annihilape"
@@ -3843,10 +3843,10 @@
     "name": "Maushold"
   },
   "Tatsugiri Droopy": {
-    "name": "Tatsugiri"
+    "name": "Tatsugiri (Forma Adagiata)"
   },
   "Tatsugiri Stretchy": {
-    "name": "Tatsugiri"
+    "name": "Tatsugiri (Forma Tesa)"
   },
   "Squawkabilly Blue Plumage": {
     "name": "Squawkabilly (Piume Azzurre)"
@@ -4174,5 +4174,26 @@
   },
   "Quaquaval": {
     "name": "Quaquaval"
+  },
+  "Mega Latias": {
+    "name": "MegaLatias"
+  },
+  "Mega Latios": {
+    "name": "MegaLatios"
+  },
+  "Porygon-Z": {
+    "name": "Porygon-Z"
+  },
+  "Mega Heatran": {
+    "name": "MegaHeatran"
+  },
+  "Mega Tatsugiri Curly": {
+    "name": "MegaTatsugiri (Forma Arcuata)"
+  },
+  "Mega Tatsugiri Droopy": {
+    "name": "MegaTatsugiri (Forma Adagiata)"
+  },
+  "Mega Tatsugiri Stretchy": {
+    "name": "MegaTatsugiri (Forma Tesa)"
   }
 }

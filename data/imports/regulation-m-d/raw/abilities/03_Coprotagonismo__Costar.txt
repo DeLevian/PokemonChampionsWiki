@@ -1,0 +1,14 @@
+POKÉMON CHAMPIONS — ABILITÀ (M-D / v1.3.0)
+Nome italiano: Coprotagonismo
+Nome inglese canonico: Costar
+Operazione: add
+Disponibile in Champions: true
+Descrizione inglese: On switch-in, this Pokemon copies all of its ally's stat stage changes.
+Descrizione italiana: Quando il Pokémon entra in campo, copia le modifiche alle statistiche dell’alleato.
+Pokémon associati:
+- Flamigo
+
+FONTI
+- showdown-champions-data: dati tecnici e descrizione inglese
+- serebii-mega-and-new-abilities: conferma abilità in Champions
+- pokeapi-localizations: nome e descrizione italiana

@@ -1,0 +1,85 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Regirock
+Nome inglese canonico: Regirock
+Numero Pokédex: 377
+Forma: Base
+
+TIPI
+- Rock
+
+STATISTICHE BASE
+HP: 80
+Attack: 100
+Defense: 200
+Special Attack: 50
+Special Defense: 100
+Speed: 50
+Total: 580
+
+ABILITÀ
+- Slot 0: Clear Body
+- Slot H: Sturdy
+
+LEARNSET (59 mosse)
+- Ancient Power
+- Body Press
+- Body Slam
+- Brick Break
+- Bulldoze
+- Charge Beam
+- Counter
+- Curse
+- Dig
+- Double-Edge
+- Drain Punch
+- Earth Power
+- Earthquake
+- Endure
+- Explosion
+- Facade
+- Fire Punch
+- Flash Cannon
+- Fling
+- Focus Blast
+- Focus Punch
+- Giga Impact
+- Gravity
+- Hammer Arm
+- Hard Press
+- Heavy Slam
+- Hyper Beam
+- Ice Punch
+- Iron Defense
+- Iron Head
+- Lock-On
+- Mega Kick
+- Meteor Beam
+- Power Gem
+- Protect
+- Psych Up
+- Rest
+- Rock Blast
+- Rock Slide
+- Rock Tomb
+- Round
+- Safeguard
+- Sand Tomb
+- Sandstorm
+- Self-Destruct
+- Sleep Talk
+- Smack Down
+- Snore
+- Stealth Rock
+- Stomping Tantrum
+- Stone Edge
+- Substitute
+- Sunny Day
+- Superpower
+- Thunder
+- Thunder Punch
+- Thunder Wave
+- Thunderbolt
+- Zap Cannon
+
+ASSET
+Artwork suggerito: Regirock.png

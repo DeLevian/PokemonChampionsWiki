@@ -1,0 +1,68 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Regieleki
+Nome inglese canonico: Regieleki
+Numero Pokédex: 894
+Forma: Base
+
+TIPI
+- Electric
+
+STATISTICHE BASE
+HP: 80
+Attack: 100
+Defense: 50
+Special Attack: 100
+Special Defense: 50
+Speed: 200
+Total: 580
+
+ABILITÀ
+- Slot 0: Transistor
+
+LEARNSET (43 mosse)
+- Acrobatics
+- Agility
+- Ancient Power
+- Assurance
+- Body Slam
+- Bounce
+- Charge
+- Charge Beam
+- Eerie Impulse
+- Electric Terrain
+- Electro Ball
+- Electroweb
+- Endure
+- Explosion
+- Extreme Speed
+- Facade
+- Giga Impact
+- Hyper Beam
+- Light Screen
+- Lock-On
+- Magnet Rise
+- Protect
+- Rain Dance
+- Rapid Spin
+- Reflect
+- Rest
+- Rising Voltage
+- Round
+- Safeguard
+- Screech
+- Self-Destruct
+- Sleep Talk
+- Snore
+- Substitute
+- Supercell Slam
+- Thrash
+- Thunder
+- Thunder Cage
+- Thunder Wave
+- Thunderbolt
+- Volt Switch
+- Wild Charge
+- Zap Cannon
+
+ASSET
+Artwork suggerito: Regieleki.png

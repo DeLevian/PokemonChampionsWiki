@@ -1,0 +1,12 @@
+POKÉMON CHAMPIONS — STRUMENTO (M-D / v1.3.0)
+Nome italiano: Bendascelta
+Nome inglese canonico: Choice Band
+Categoria: Strumento tenuto
+Disponibile in Champions: true
+Consumabile: false
+Descrizione inglese: Holder's Attack is 1.5x, but it can only select the first move it executes.
+Descrizione italiana: Strumento da dare a un Pokémon. Questa benda aumenta l’Attacco, ma permette l’uso di una sola mossa.
+Sprite: choice-band.png
+
+NOTE
+- Nessuna.

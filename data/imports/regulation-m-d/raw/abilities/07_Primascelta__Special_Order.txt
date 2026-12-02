@@ -1,0 +1,16 @@
+POKÉMON CHAMPIONS — ABILITÀ (M-D / v1.3.0)
+Nome italiano: Primascelta
+Nome inglese canonico: Special Order
+Operazione: add
+Disponibile in Champions: true
+Descrizione inglese: On switch-in, this Pokemon's Sp. Atk is raised by 1 stage.
+Descrizione italiana: Quando il Pokémon entra in campo, il suo Attacco Speciale aumenta di 1 grado.
+Pokémon associati:
+- Mega Tatsugiri Curly
+- Mega Tatsugiri Droopy
+- Mega Tatsugiri Stretchy
+
+FONTI
+- showdown-champions-data: dati tecnici e descrizione inglese
+- serebii-mega-and-new-abilities: conferma abilità in Champions
+- pokeapi-localizations: nome e descrizione italiana

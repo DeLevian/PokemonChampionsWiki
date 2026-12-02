@@ -1,0 +1,14 @@
+POKÉMON CHAMPIONS — ABILITÀ (M-D / v1.3.0)
+Nome italiano: Cambiacolore
+Nome inglese canonico: Color Change
+Operazione: add
+Disponibile in Champions: true
+Descrizione inglese: This Pokemon's type changes to match the type of the last move that hit it, unless that type is already one of its types. This effect applies after all hits from a multi-hit move. This effect is prevented if the move had a secondary effect removed by the Sheer Force Ability.
+Descrizione italiana: Il Pokémon acquisisce il tipo della mossa subita.
+Pokémon associati:
+- Kecleon
+
+FONTI
+- showdown-champions-data: dati tecnici e descrizione inglese
+- serebii-mega-and-new-abilities: conferma abilità in Champions
+- pokeapi-localizations: nome e descrizione italiana

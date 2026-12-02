@@ -1,0 +1,79 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Terrakion
+Nome inglese canonico: Terrakion
+Numero Pokédex: 639
+Forma: Base
+
+TIPI
+- Rock
+- Fighting
+
+STATISTICHE BASE
+HP: 91
+Attack: 129
+Defense: 90
+Special Attack: 72
+Special Defense: 90
+Speed: 108
+Total: 580
+
+ABILITÀ
+- Slot 0: Justified
+
+LEARNSET (53 mosse)
+- Aerial Ace
+- Air Slash
+- Aura Sphere
+- Body Slam
+- Brick Break
+- Bulldoze
+- Calm Mind
+- Close Combat
+- Coaching
+- Double-Edge
+- Earth Power
+- Earthquake
+- Endure
+- Facade
+- Focus Blast
+- Giga Impact
+- Head Smash
+- Helping Hand
+- High Horsepower
+- Hyper Beam
+- Iron Head
+- Megahorn
+- Poison Jab
+- Protect
+- Psych Up
+- Quick Attack
+- Quick Guard
+- Reflect
+- Rest
+- Reversal
+- Roar
+- Rock Blast
+- Rock Slide
+- Rock Tomb
+- Round
+- Sacred Sword
+- Safeguard
+- Sandstorm
+- Scary Face
+- Sleep Talk
+- Smack Down
+- Smart Strike
+- Snore
+- Stealth Rock
+- Stomping Tantrum
+- Stone Edge
+- Substitute
+- Superpower
+- Swords Dance
+- Taunt
+- Upper Hand
+- X-Scissor
+- Zen Headbutt
+
+ASSET
+Artwork suggerito: Terrakion.png

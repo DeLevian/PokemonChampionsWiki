@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "current": "regulation-m-c",
+  "current": "regulation-m-d",
   "releases": [
     {
       "id": "regulation-m-c",
@@ -14,6 +14,20 @@
         "moves": 15,
         "abilities": 15,
         "items": 18
+      }
+    },
+    {
+      "id": "regulation-m-d",
+      "title": "Regolamento M-D",
+      "label": "M-D",
+      "date": "2026-12-02",
+      "summary": "Aggiornamento v1.3.0 e Regolamento M-D: 31 nuovi Pokémon e forme (incluse 6 nuove Mega), 1 aggiornamento confermato (Greninja Morfosintonia), 38 learnset aggiornati, 15 mosse, 15 abilità e 12 strumenti.",
+      "manifest": "regulation-m-d.json",
+      "counts": {
+        "pokemon": 70,
+        "moves": 15,
+        "abilities": 15,
+        "items": 12
       }
     }
   ]

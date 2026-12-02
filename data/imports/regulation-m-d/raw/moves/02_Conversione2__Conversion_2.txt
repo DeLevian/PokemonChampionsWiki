@@ -1,0 +1,16 @@
+POKÉMON CHAMPIONS — MOSSA (M-D / v1.3.0)
+Nome italiano: Conversione2
+Nome inglese canonico: Conversion 2
+Tipo: Normal
+Categoria: Status
+Potenza: null
+Precisione: null
+PP: 20
+Priorità: 0
+Bersaglio: normal
+Disponibile in Champions: true
+Descrizione inglese: The user's type changes to match a type that resists or is immune to the type of the last move used by the target, but not either of its current types. The determined type of the move is used rather than the original type. Fails if the target has not made a move, if the user cannot change its type, or if this move would only be able to select one of the user's current types.
+Descrizione italiana: Il Pokémon cambia tipo per rendersi resistente al tipo dell’ultima mossa usata dal bersaglio.
+
+NOTE
+- Nessuna.

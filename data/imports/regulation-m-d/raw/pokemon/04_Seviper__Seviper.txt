@@ -1,0 +1,102 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Seviper
+Nome inglese canonico: Seviper
+Numero Pokédex: 336
+Forma: Base
+
+TIPI
+- Poison
+
+STATISTICHE BASE
+HP: 73
+Attack: 100
+Defense: 60
+Special Attack: 100
+Special Defense: 60
+Speed: 65
+Total: 458
+
+ABILITÀ
+- Slot 0: Shed Skin
+- Slot H: Infiltrator
+
+LEARNSET (76 mosse)
+- Acid Spray
+- Assurance
+- Belch
+- Bite
+- Body Slam
+- Breaking Swipe
+- Brick Break
+- Brutal Swing
+- Bulldoze
+- Coil
+- Crunch
+- Curse
+- Dark Pulse
+- Dig
+- Double-Edge
+- Earthquake
+- Endeavor
+- Endure
+- Facade
+- Feint
+- Final Gambit
+- Fire Fang
+- Flamethrower
+- Gastro Acid
+- Giga Drain
+- Giga Impact
+- Glare
+- Gunk Shot
+- Haze
+- Helping Hand
+- Hyper Beam
+- Ice Fang
+- Iron Head
+- Iron Tail
+- Knock Off
+- Lash Out
+- Night Slash
+- Payback
+- Poison Fang
+- Poison Jab
+- Pounce
+- Power Whip
+- Protect
+- Psychic Fangs
+- Rain Dance
+- Rest
+- Reversal
+- Round
+- Scale Shot
+- Scary Face
+- Screech
+- Seed Bomb
+- Skitter Smack
+- Sleep Talk
+- Sludge Bomb
+- Sludge Wave
+- Snarl
+- Snore
+- Spit Up
+- Stockpile
+- Substitute
+- Sunny Day
+- Swagger
+- Swallow
+- Switcheroo
+- Swords Dance
+- Taunt
+- Thief
+- Throat Chop
+- Thunder Fang
+- Toxic
+- Trailblaze
+- Venoshock
+- Wrap
+- X-Scissor
+- Zen Headbutt
+
+ASSET
+Artwork suggerito: Seviper.png

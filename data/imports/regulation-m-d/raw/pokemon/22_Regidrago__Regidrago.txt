@@ -1,0 +1,62 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Regidrago
+Nome inglese canonico: Regidrago
+Numero Pokédex: 895
+Forma: Base
+
+TIPI
+- Dragon
+
+STATISTICHE BASE
+HP: 200
+Attack: 100
+Defense: 50
+Special Attack: 100
+Special Defense: 50
+Speed: 80
+Total: 580
+
+ABILITÀ
+- Slot 0: Dragon's Maw
+
+LEARNSET (37 mosse)
+- Ancient Power
+- Bite
+- Body Slam
+- Breaking Swipe
+- Crunch
+- Draco Meteor
+- Dragon Cheer
+- Dragon Claw
+- Dragon Dance
+- Dragon Energy
+- Dragon Pulse
+- Earth Power
+- Earthquake
+- Endure
+- Explosion
+- Facade
+- Fire Fang
+- Focus Energy
+- Giga Impact
+- Hammer Arm
+- Hyper Beam
+- Ice Fang
+- Light Screen
+- Outrage
+- Protect
+- Reflect
+- Rest
+- Reversal
+- Round
+- Safeguard
+- Scale Shot
+- Self-Destruct
+- Sleep Talk
+- Snore
+- Substitute
+- Thrash
+- Thunder Fang
+
+ASSET
+Artwork suggerito: Regidrago.png

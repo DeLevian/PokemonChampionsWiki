@@ -1,0 +1,84 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Registeel
+Nome inglese canonico: Registeel
+Numero Pokédex: 379
+Forma: Base
+
+TIPI
+- Steel
+
+STATISTICHE BASE
+HP: 80
+Attack: 75
+Defense: 150
+Special Attack: 75
+Special Defense: 150
+Speed: 50
+Total: 580
+
+ABILITÀ
+- Slot 0: Clear Body
+- Slot H: Light Metal
+
+LEARNSET (58 mosse)
+- Amnesia
+- Ancient Power
+- Body Press
+- Body Slam
+- Brick Break
+- Bulldoze
+- Charge Beam
+- Curse
+- Double-Edge
+- Earthquake
+- Endure
+- Explosion
+- Facade
+- Flash Cannon
+- Fling
+- Focus Blast
+- Focus Punch
+- Giga Impact
+- Gravity
+- Hammer Arm
+- Hard Press
+- Heavy Slam
+- Hyper Beam
+- Ice Punch
+- Ice Spinner
+- Iron Defense
+- Iron Head
+- Lock-On
+- Mega Kick
+- Metal Burst
+- Metal Sound
+- Meteor Beam
+- Protect
+- Psych Up
+- Rain Dance
+- Rest
+- Rock Slide
+- Rock Tomb
+- Round
+- Safeguard
+- Sand Tomb
+- Sandstorm
+- Self-Destruct
+- Shadow Claw
+- Sleep Talk
+- Snore
+- Stealth Rock
+- Steel Beam
+- Steel Roller
+- Stomping Tantrum
+- Substitute
+- Sunny Day
+- Superpower
+- Thunder
+- Thunder Punch
+- Thunder Wave
+- Thunderbolt
+- Zap Cannon
+
+ASSET
+Artwork suggerito: Registeel.png

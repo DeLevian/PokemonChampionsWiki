@@ -1,0 +1,12 @@
+POKÉMON CHAMPIONS — ABILITÀ (M-D / v1.3.0)
+Nome italiano: Morfosintonia
+Nome inglese canonico: Battle Bond
+Operazione: verify
+Disponibile in Champions: true
+Descrizione inglese: If this Pokemon is a Greninja, its Attack, Special Attack, and Speed are raised by 1 stage if it attacks and knocks out another Pokemon. This effect can only happen once per battle.
+Descrizione italiana: Quando il Pokémon attacca e manda KO un Pokémon avversario, la sua Velocità, Attacco e Attacco Speciale aumentano di 1 livello.
+Pokémon associati:
+- Greninja
+
+NOTE
+- Confermata la distribuzione speciale di Greninja con Morfosintonia nel Regular Roster M-D (può anche megaevolversi in MegaGreninja).

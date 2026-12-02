@@ -1,0 +1,78 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Regice
+Nome inglese canonico: Regice
+Numero Pokédex: 378
+Forma: Base
+
+TIPI
+- Ice
+
+STATISTICHE BASE
+HP: 80
+Attack: 50
+Defense: 100
+Special Attack: 100
+Special Defense: 200
+Speed: 50
+Total: 580
+
+ABILITÀ
+- Slot 0: Clear Body
+- Slot H: Ice Body
+
+LEARNSET (52 mosse)
+- Amnesia
+- Ancient Power
+- Avalanche
+- Blizzard
+- Body Press
+- Body Slam
+- Brick Break
+- Bulldoze
+- Charge Beam
+- Curse
+- Earthquake
+- Endure
+- Explosion
+- Facade
+- Flash Cannon
+- Fling
+- Focus Blast
+- Focus Punch
+- Giga Impact
+- Gravity
+- Hammer Arm
+- Heavy Slam
+- Hyper Beam
+- Ice Beam
+- Ice Punch
+- Ice Spinner
+- Icicle Spear
+- Icy Wind
+- Iron Head
+- Lock-On
+- Mega Kick
+- Mirror Coat
+- Protect
+- Psych Up
+- Rain Dance
+- Rest
+- Rock Slide
+- Rock Tomb
+- Round
+- Safeguard
+- Self-Destruct
+- Sleep Talk
+- Snore
+- Snowscape
+- Stomping Tantrum
+- Substitute
+- Superpower
+- Thunder
+- Thunder Punch
+- Thunder Wave
+- Thunderbolt
+- Zap Cannon
+
+ASSET
+Artwork suggerito: Regice.png

@@ -1,0 +1,82 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Cobalion
+Nome inglese canonico: Cobalion
+Numero Pokédex: 638
+Forma: Base
+
+TIPI
+- Steel
+- Fighting
+
+STATISTICHE BASE
+HP: 91
+Attack: 90
+Defense: 129
+Special Attack: 90
+Special Defense: 72
+Speed: 108
+Total: 580
+
+ABILITÀ
+- Slot 0: Justified
+
+LEARNSET (56 mosse)
+- Aerial Ace
+- Air Slash
+- Aura Sphere
+- Body Press
+- Body Slam
+- Bounce
+- Brick Break
+- Calm Mind
+- Close Combat
+- Coaching
+- Double-Edge
+- Endure
+- Facade
+- Flash Cannon
+- Focus Blast
+- Giga Impact
+- Heavy Slam
+- Helping Hand
+- Hyper Beam
+- Iron Defense
+- Iron Head
+- Megahorn
+- Metal Burst
+- Metal Sound
+- Poison Jab
+- Protect
+- Psych Up
+- Quick Attack
+- Quick Guard
+- Rain Dance
+- Reflect
+- Rest
+- Reversal
+- Roar
+- Round
+- Sacred Sword
+- Safeguard
+- Sandstorm
+- Scary Face
+- Sleep Talk
+- Smart Strike
+- Snore
+- Stealth Rock
+- Steel Beam
+- Stone Edge
+- Substitute
+- Sunny Day
+- Superpower
+- Swords Dance
+- Taunt
+- Thunder Wave
+- Upper Hand
+- Vacuum Wave
+- Volt Switch
+- X-Scissor
+- Zen Headbutt
+
+ASSET
+Artwork suggerito: Cobalion.png

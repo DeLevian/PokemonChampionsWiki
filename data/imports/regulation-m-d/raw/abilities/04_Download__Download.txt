@@ -1,0 +1,14 @@
+POKÉMON CHAMPIONS — ABILITÀ (M-D / v1.3.0)
+Nome italiano: Download
+Nome inglese canonico: Download
+Operazione: add
+Disponibile in Champions: true
+Descrizione inglese: On switch-in, this Pokemon's Attack or Special Attack is raised by 1 stage based on the weaker combined defensive stat of all opposing Pokemon. Attack is raised if their Defense is lower, and Special Attack is raised if their Special Defense is the same or lower.
+Descrizione italiana: Il Pokémon analizza Difesa e Difesa Speciale degli avversari e, a seconda di qual è più bassa, aumenta il proprio Attacco o Attacco Speciale.
+Pokémon associati:
+- Porygon-Z
+
+FONTI
+- showdown-champions-data: dati tecnici e descrizione inglese
+- serebii-mega-and-new-abilities: conferma abilità in Champions
+- pokeapi-localizations: nome e descrizione italiana

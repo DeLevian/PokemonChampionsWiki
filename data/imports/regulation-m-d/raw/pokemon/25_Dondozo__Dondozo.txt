@@ -1,0 +1,67 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Dondozo
+Nome inglese canonico: Dondozo
+Numero Pokédex: 977
+Forma: Base
+
+TIPI
+- Water
+
+STATISTICHE BASE
+HP: 150
+Attack: 100
+Defense: 115
+Special Attack: 65
+Special Defense: 65
+Speed: 35
+Total: 530
+
+ABILITÀ
+- Slot 0: Unaware
+- Slot 1: Oblivious
+- Slot H: Water Veil
+
+LEARNSET (40 mosse)
+- Aqua Tail
+- Avalanche
+- Body Press
+- Body Slam
+- Bulldoze
+- Chilling Water
+- Crunch
+- Curse
+- Dive
+- Double-Edge
+- Earthquake
+- Endure
+- Facade
+- Flail
+- Giga Impact
+- Heavy Slam
+- Hydro Pump
+- Hyper Beam
+- Ice Fang
+- Iron Tail
+- Liquidation
+- Noble Roar
+- Order Up
+- Outrage
+- Protect
+- Rain Dance
+- Rest
+- Rock Slide
+- Scary Face
+- Sleep Talk
+- Soak
+- Stomping Tantrum
+- Substitute
+- Surf
+- Thrash
+- Tickle
+- Water Pulse
+- Waterfall
+- Wave Crash
+- Zen Headbutt
+
+ASSET
+Artwork suggerito: Dondozo.png

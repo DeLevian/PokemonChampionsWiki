@@ -1,0 +1,16 @@
+POKÉMON CHAMPIONS — MOSSA (M-D / v1.3.0)
+Nome italiano: Sbriciolmano
+Nome inglese canonico: Crush Grip
+Tipo: Normal
+Categoria: Physical
+Potenza: 120
+Precisione: 100
+PP: 8
+Priorità: 0
+Bersaglio: normal
+Disponibile in Champions: true
+Descrizione inglese: Power is equal to 120 * (target's current HP / target's maximum HP), rounded half down, but not less than 1.
+Descrizione italiana: Il Pokémon stringe il bersaglio con grande forza. Più PS rimangono al bersaglio, maggiore è la potenza della mossa.
+
+NOTE
+- Serebii Champions Attackdex indica Base Power 120 (variabile 1-120), mentre Showdown mantiene 0 con calcolo dinamico.

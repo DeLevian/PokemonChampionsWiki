@@ -37,7 +37,7 @@
   {
     "name": "Adrenaline Orb",
     "description": "Raises holder's Speed by 1 stage if it gets affected by Intimidate. Single use.",
-    "inChampions": false
+    "inChampions": true
   },
   {
     "name": "Aerodactylite",
@@ -97,7 +97,7 @@
   {
     "name": "Assault Vest",
     "description": "Holder's Sp. Def is 1.5x, but it can only select damaging moves.",
-    "inChampions": false
+    "inChampions": true
   },
   {
     "name": "Audinite",
@@ -342,7 +342,7 @@
   {
     "name": "Choice Band",
     "description": "Holder's Attack is 1.5x, but it can only select the first move it executes.",
-    "inChampions": false
+    "inChampions": true
   },
   {
     "name": "Choice Scarf",
@@ -352,7 +352,7 @@
   {
     "name": "Choice Specs",
     "description": "Holder's Sp. Atk is 1.5x, but it can only select the first move it executes.",
-    "inChampions": false
+    "inChampions": true
   },
   {
     "name": "Chople Berry",
@@ -737,7 +737,7 @@
   {
     "name": "Flame Orb",
     "description": "At the end of every turn, this item attempts to burn the holder.",
-    "inChampions": false
+    "inChampions": true
   },
   {
     "name": "Flame Plate",
@@ -1006,8 +1006,8 @@
   },
   {
     "name": "Heatranite",
-    "description": "",
-    "inChampions": false
+    "description": "If held by a Heatran, this item allows it to Mega Evolve in battle.",
+    "inChampions": true
   },
   {
     "name": "Heavy Ball",
@@ -1157,12 +1157,12 @@
   {
     "name": "Latiasite",
     "description": "If held by a Latias, this item allows it to Mega Evolve in battle.",
-    "inChampions": false
+    "inChampions": true
   },
   {
     "name": "Latiosite",
     "description": "If held by a Latios, this item allows it to Mega Evolve in battle.",
-    "inChampions": false
+    "inChampions": true
   },
   {
     "name": "Lax Incense",
@@ -1462,7 +1462,7 @@
   {
     "name": "Mirror Herb",
     "description": "When an opposing Pokemon raises a stat stage, the holder copies it. Single use.",
-    "inChampions": false
+    "inChampions": true
   },
   {
     "name": "Misty Seed",
@@ -2726,8 +2726,8 @@
   },
   {
     "name": "Tatsugirinite",
-    "description": "",
-    "inChampions": false
+    "description": "If held by a Tatsugiri, this item allows it to Mega Evolve in battle.",
+    "inChampions": true
   },
   {
     "name": "Terrain Extender",
@@ -2757,7 +2757,7 @@
   {
     "name": "Toxic Orb",
     "description": "At the end of every turn, this item attempts to badly poison the holder.",
-    "inChampions": false
+    "inChampions": true
   },
   {
     "name": "Toxic Plate",
@@ -2852,7 +2852,7 @@
   {
     "name": "Weakness Policy",
     "description": "If holder is hit super effectively, raises Attack, Sp. Atk by 2 stages. Single use.",
-    "inChampions": false
+    "inChampions": true
   },
   {
     "name": "Wellspring Mask",

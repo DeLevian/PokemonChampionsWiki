@@ -1,0 +1,16 @@
+POKÉMON CHAMPIONS — MOSSA (M-D / v1.3.0)
+Nome italiano: Dragoenergia
+Nome inglese canonico: Dragon Energy
+Tipo: Dragon
+Categoria: Special
+Potenza: 150
+Precisione: 100
+PP: 8
+Priorità: 0
+Bersaglio: allAdjacentFoes
+Disponibile in Champions: true
+Descrizione inglese: Power is equal to (user's current HP * 150 / user's maximum HP), rounded down, but not less than 1.
+Descrizione italiana: Infligge danni normali senza effetti aggiuntivi.
+
+NOTE
+- Nessuna.

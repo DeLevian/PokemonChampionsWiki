@@ -1,0 +1,14 @@
+POKÉMON CHAMPIONS — ABILITÀ (M-D / v1.3.0)
+Nome italiano: Idrovelo
+Nome inglese canonico: Water Veil
+Operazione: add
+Disponibile in Champions: true
+Descrizione inglese: This Pokemon cannot be burned. Gaining this Ability while burned cures it.
+Descrizione italiana: Un velo d’acqua riveste il corpo del Pokémon impedendogli di venire scottato.
+Pokémon associati:
+- Dondozo
+
+FONTI
+- showdown-champions-data: dati tecnici e descrizione inglese
+- serebii-mega-and-new-abilities: conferma abilità in Champions
+- pokeapi-localizations: nome e descrizione italiana

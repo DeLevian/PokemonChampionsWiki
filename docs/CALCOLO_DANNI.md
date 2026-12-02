@@ -73,8 +73,8 @@ Il calcolo conserva gli arrotondamenti intermedi usati dal motore di riferimento
 - matrice dei tipi, incluse doppie debolezze, resistenze e immunità;
 - sole e pioggia per Fuoco e Acqua;
 - Campo Elettrico, Erboso, Psichico e Nebbioso per i modificatori diretti;
-- abilità comuni che modificano direttamente potenza, statistiche, STAB o danno;
-- strumenti offensivi di tipo, Life Orb, Expert Belt, Muscle Band e Wise Glasses;
+- abilità comuni che modificano direttamente potenza, statistiche, STAB o danno (incluse Transistor ×1,3 Elettro e Dragomascelle ×1,5 Drago);
+- strumenti offensivi di tipo, Choice Band, Choice Specs, Assault Vest, Life Orb, Expert Belt, Muscle Band e Wise Glasses;
 - bacche che riducono il danno e Palloncino per l'interazione con i campi;
 - brutto colpo;
 - scottatura, inclusa l'interazione con Dentistretti;
@@ -92,7 +92,7 @@ Non sono ancora applicati automaticamente:
 - mosse multi-colpo;
 - danni residui, recupero e precisione nella probabilità di KO;
 - potenze dinamiche e formule speciali di singole mosse;
-- effetti specifici introdotti o modificati da Champions non presenti nel nucleo base.
+- effetti specifici introdotti o modificati da Champions non presenti nel nucleo base (es. Toxic Boost ×2 in v1.3.0 quando avvelenato, poiché la UI modella solo la scottatura; Dragon Energy segnalata come mossa a potenza variabile).
 
 La UI segnala varie mosse note per usare statistiche o potenze speciali. Prima di estendere il calcolatore, ogni nuovo modificatore deve essere confrontato con una fonte tecnica e accompagnato da un test numerico.
 

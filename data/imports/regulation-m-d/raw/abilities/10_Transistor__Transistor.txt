@@ -1,0 +1,14 @@
+POKÉMON CHAMPIONS — ABILITÀ (M-D / v1.3.0)
+Nome italiano: Transistor
+Nome inglese canonico: Transistor
+Operazione: add
+Disponibile in Champions: true
+Descrizione inglese: This Pokemon's offensive stat is multiplied by 1.3 while using an Electric-type attack.
+Descrizione italiana: Potenzia le mosse di tipo Elettro.
+Pokémon associati:
+- Regieleki
+
+FONTI
+- showdown-champions-data: dati tecnici e descrizione inglese
+- serebii-mega-and-new-abilities: conferma abilità in Champions
+- pokeapi-localizations: nome e descrizione italiana

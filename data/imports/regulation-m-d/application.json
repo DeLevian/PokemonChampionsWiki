@@ -1,0 +1,19 @@
+{
+  "package": "regulation-m-d",
+  "appliedAtUtc": "2026-12-02T12:40:59.081832+00:00",
+  "conflictsApproved": true,
+  "counts": {
+    "pokemon": 364,
+    "movesInChampions": 518,
+    "movesTotal": 900,
+    "abilities": 228,
+    "items": 583,
+    "itemsInChampions": 178,
+    "natures": 25,
+    "types": 18
+  },
+  "validation": {
+    "errors": 0,
+    "warnings": 0
+  }
+}

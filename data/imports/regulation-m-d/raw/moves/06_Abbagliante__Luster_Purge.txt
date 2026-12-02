@@ -1,0 +1,16 @@
+POKÉMON CHAMPIONS — MOSSA (M-D / v1.3.0)
+Nome italiano: Abbagliante
+Nome inglese canonico: Luster Purge
+Tipo: Psychic
+Categoria: Special
+Potenza: 95
+Precisione: 100
+PP: 8
+Priorità: 0
+Bersaglio: normal
+Disponibile in Champions: true
+Descrizione inglese: Has a 50% chance to lower the target's Special Defense by 1 stage.
+Descrizione italiana: Il Pokémon sprigiona una luce abbagliante che può anche ridurre la Difesa Speciale del bersaglio.
+
+NOTE
+- Nessuna.

@@ -1,0 +1,82 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Porygon-Z
+Nome inglese canonico: Porygon-Z
+Numero Pokédex: 474
+Forma: Base
+
+TIPI
+- Normal
+
+STATISTICHE BASE
+HP: 85
+Attack: 80
+Defense: 70
+Special Attack: 135
+Special Defense: 75
+Speed: 90
+Total: 535
+
+ABILITÀ
+- Slot 0: Adaptability
+- Slot 1: Download
+- Slot H: Analytic
+
+LEARNSET (55 mosse)
+- Agility
+- Blizzard
+- Charge
+- Charge Beam
+- Confuse Ray
+- Conversion
+- Conversion 2
+- Dark Pulse
+- Discharge
+- Double-Edge
+- Eerie Impulse
+- Electroweb
+- Endure
+- Facade
+- Foul Play
+- Giga Impact
+- Gravity
+- Guard Swap
+- Hyper Beam
+- Ice Beam
+- Icy Wind
+- Iron Tail
+- Lock-On
+- Magnet Rise
+- Metal Sound
+- Nasty Plot
+- Power Swap
+- Protect
+- Psychic
+- Psyshock
+- Rain Dance
+- Recover
+- Recycle
+- Rest
+- Round
+- Self-Destruct
+- Shadow Ball
+- Sleep Talk
+- Snore
+- Solar Beam
+- Speed Swap
+- Substitute
+- Sunny Day
+- Thief
+- Thunder
+- Thunder Wave
+- Thunderbolt
+- Tri Attack
+- Trick
+- Trick Room
+- Uproar
+- Volt Switch
+- Wonder Room
+- Zap Cannon
+- Zen Headbutt
+
+ASSET
+Artwork suggerito: Porygon Z.png

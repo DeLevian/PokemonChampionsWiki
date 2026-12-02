@@ -1,0 +1,12 @@
+POKÉMON CHAMPIONS — STRUMENTO (M-D / v1.3.0)
+Nome italiano: Latiasite
+Nome inglese canonico: Latiasite
+Categoria: Megapietra
+Disponibile in Champions: true
+Consumabile: false
+Descrizione inglese: If held by a Latias, this item allows it to Mega Evolve in battle.
+Descrizione italiana: Una delle misteriose Megapietre. Data a Latias, gli permette di megaevolversi durante la lotta.
+Sprite: latiasite.png
+
+NOTE
+- Nessuna.

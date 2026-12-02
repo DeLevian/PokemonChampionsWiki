@@ -1,0 +1,14 @@
+POKÉMON CHAMPIONS — ABILITÀ (M-D / v1.3.0)
+Nome italiano: Idrorinforzo
+Nome inglese canonico: Water Compaction
+Operazione: add
+Disponibile in Champions: true
+Descrizione inglese: This Pokemon's Defense is raised 2 stages after it is damaged by a Water-type move.
+Descrizione italiana: Se il Pokémon subisce una mossa di tipo Acqua, la sua Difesa aumenta di molto.
+Pokémon associati:
+- Mega Heatran
+
+FONTI
+- showdown-champions-data: dati tecnici e descrizione inglese
+- serebii-mega-and-new-abilities: conferma abilità in Champions
+- pokeapi-localizations: nome e descrizione italiana

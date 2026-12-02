@@ -1,0 +1,47 @@
+POKÉMON CHAMPIONS — VERSIONE 1.3.0 (2 DICEMBRE 2026)
+
+AGGIUNTE AI LEARNSET
+- Alakazam: +Psych Up
+- Mega Alakazam: +Psych Up
+- Starmie: +Psych Up
+- Mega Starmie: +Psych Up
+- Mr. Mime: +Psych Up
+- Mawile: +Psych Up
+- Mega Mawile: +Psych Up
+- Altaria: +Psych Up
+- Mega Altaria: +Psych Up
+- Castform: +Psych Up
+- Absol: +Psych Up
+- Mega Absol: +Psych Up
+- Mega Absol Z: +Psych Up
+- Roserade: +Psych Up
+- Weavile: +Psych Up
+- Rotom: +Psych Up
+- Liepard: +Psych Up
+- Musharna: +Psych Up
+- Audino: +Psych Up
+- Mega Audino: +Psych Up
+- Cofagrigus: +Psych Up
+- Slurpuff: +Psych Up
+- Drampa: +Psych Up
+- Mega Drampa: +Psych Up
+- Annihilape: +Psych Up
+- Vaporeon: +Play Rough
+- Jolteon: +Play Rough
+- Flareon: +Play Rough
+- Espeon: +Play Rough
+- Umbreon: +Play Rough, Wonder Room
+- Leafeon: +Play Rough
+- Glaceon: +Play Rough
+- Emboar: +Slack Off
+- Mega Emboar: +Slack Off
+- Beedrill: +Roost
+- Mega Beedrill: +Roost
+- Hydreigon: +Roost
+- Emolga: +Tailwind
+
+GRENINJA MORFOSINTONIA
+- Greninja (Battle Bond) ottenibile nel Regular Roster M-D; abilitato alla megaevoluzione in MegaGreninja.
+
+NOTA DATABASE PREESISTENTE
+- Audit su moves.json: 7 mosse pre-M-D già presenti nei learnset (Barb Barrage, Make It Rain, No Retreat, Pound, Rage Fist, Spirit Break, Topsy-Turvy) risultano ancora marcate inChampions: false nel DB precedente; non incluse in regulation-m-d per non attribuirle erroneamente al regolamento M-D.

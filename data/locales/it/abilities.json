@@ -165,7 +165,7 @@
   },
   "Flash Fire": {
     "name": "Fuocardore",
-    "description": "Le mosse Fuoco non hanno effetto sul Pokémon e potenziano del 50% le sue mosse Fuoco."
+    "description": "Le mosse di tipo Fuoco non hanno effetto sul Pokémon e gli conferiscono lo stato potenziamento Fuoco (+50% alle mosse Fuoco), che in v1.3.0 persiste anche dopo la megaevoluzione."
   },
   "Flower Veil": {
     "name": "Fiorvelo",
@@ -617,7 +617,7 @@
   },
   "Stalwart": {
     "name": "Volontà di Ferro",
-    "description": "Il Pokémon ignora mosse e abilità che attirano gli attacchi."
+    "description": "Il Pokémon ignora mosse e abilità che attirano gli attacchi e, da v1.3.0, ignora anche gli effetti di Sostituto del bersaglio."
   },
   "Stamina": {
     "name": "Sopportazione",
@@ -862,5 +862,53 @@
   "Thermal Exchange": {
     "name": "Termoscambio",
     "description": "Quando il Pokémon subisce una mossa di tipo Fuoco, il suo Attacco aumenta di 1 grado. Inoltre non può essere scottato."
+  },
+  "Color Change": {
+    "name": "Cambiacolore",
+    "description": "Il Pokémon acquisisce il tipo della mossa subita."
+  },
+  "Commander": {
+    "name": "Torre di Comando",
+    "description": "Quando il Pokémon entra in campo ed è presente un Dondozo alleato, si ficca nella bocca di quest’ultimo e da lì impartisce ordini."
+  },
+  "Costar": {
+    "name": "Coprotagonismo",
+    "description": "Quando il Pokémon entra in campo, copia le modifiche alle statistiche dell’alleato."
+  },
+  "Download": {
+    "name": "Download",
+    "description": "Il Pokémon analizza Difesa e Difesa Speciale degli avversari e, a seconda di qual è più bassa, aumenta il proprio Attacco o Attacco Speciale."
+  },
+  "Dragon's Maw": {
+    "name": "Dragomascelle",
+    "description": "Potenzia le mosse di tipo Drago."
+  },
+  "Slow Start": {
+    "name": "Lentoinizio",
+    "description": "Dimezza per cinque turni l’Attacco e la Velocità."
+  },
+  "Special Order": {
+    "name": "Primascelta",
+    "description": "Quando il Pokémon entra in campo, il suo Attacco Speciale aumenta di 1 grado."
+  },
+  "Storm Drain": {
+    "name": "Acquascolo",
+    "description": "Il Pokémon attira e neutralizza le mosse di tipo Acqua e fa aumentare il proprio Attacco Speciale."
+  },
+  "Toxic Boost": {
+    "name": "Velenimpeto",
+    "description": "Se il Pokémon è avvelenato, la potenza delle sue mosse fisiche raddoppia (×2 in Champions)."
+  },
+  "Transistor": {
+    "name": "Transistor",
+    "description": "Potenzia le mosse di tipo Elettro."
+  },
+  "Water Compaction": {
+    "name": "Idrorinforzo",
+    "description": "Se il Pokémon subisce una mossa di tipo Acqua, la sua Difesa aumenta di molto."
+  },
+  "Water Veil": {
+    "name": "Idrovelo",
+    "description": "Un velo d’acqua riveste il corpo del Pokémon impedendogli di venire scottato."
   }
 }

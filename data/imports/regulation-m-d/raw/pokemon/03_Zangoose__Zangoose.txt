@@ -1,0 +1,104 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Zangoose
+Nome inglese canonico: Zangoose
+Numero Pokédex: 335
+Forma: Base
+
+TIPI
+- Normal
+
+STATISTICHE BASE
+HP: 73
+Attack: 115
+Defense: 60
+Special Attack: 60
+Special Defense: 60
+Speed: 90
+Total: 458
+
+ABILITÀ
+- Slot 0: Immunity
+- Slot H: Toxic Boost
+
+LEARNSET (78 mosse)
+- Aerial Ace
+- Agility
+- Aura Sphere
+- Baton Pass
+- Belly Drum
+- Blizzard
+- Body Slam
+- Brick Break
+- Close Combat
+- Counter
+- Crush Claw
+- Curse
+- Detect
+- Dig
+- Disable
+- Double Hit
+- Double-Edge
+- Endeavor
+- Endure
+- Facade
+- Fake Out
+- Feint
+- Final Gambit
+- Fire Blast
+- Fire Punch
+- Flail
+- Flamethrower
+- Fling
+- Focus Blast
+- Focus Punch
+- Giga Impact
+- Grass Knot
+- Gunk Shot
+- Helping Hand
+- Hyper Beam
+- Ice Beam
+- Ice Punch
+- Icy Wind
+- Iron Tail
+- Knock Off
+- Low Kick
+- Low Sweep
+- Night Slash
+- Payback
+- Poison Jab
+- Power Trip
+- Protect
+- Quick Attack
+- Quick Guard
+- Rain Dance
+- Rest
+- Reversal
+- Roar
+- Rock Slide
+- Rock Tomb
+- Round
+- Seed Bomb
+- Shadow Ball
+- Shadow Claw
+- Slash
+- Sleep Talk
+- Snore
+- Solar Beam
+- Substitute
+- Sunny Day
+- Surf
+- Switcheroo
+- Swords Dance
+- Taunt
+- Thief
+- Throat Chop
+- Thunder
+- Thunder Punch
+- Thunder Wave
+- Thunderbolt
+- Upper Hand
+- X-Scissor
+- Zen Headbutt
+
+ASSET
+Artwork suggerito: Zangoose.png

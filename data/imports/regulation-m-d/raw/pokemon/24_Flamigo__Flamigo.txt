@@ -1,0 +1,77 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Flamigo
+Nome inglese canonico: Flamigo
+Numero Pokédex: 973
+Forma: Base
+
+TIPI
+- Flying
+- Fighting
+
+STATISTICHE BASE
+HP: 82
+Attack: 115
+Defense: 74
+Special Attack: 75
+Special Defense: 64
+Speed: 90
+Total: 500
+
+ABILITÀ
+- Slot 0: Scrappy
+- Slot 1: Tangled Feet
+- Slot H: Costar
+
+LEARNSET (49 mosse)
+- Acrobatics
+- Aerial Ace
+- Agility
+- Air Cutter
+- Air Slash
+- Brave Bird
+- Bulk Up
+- Chilling Water
+- Close Combat
+- Copycat
+- Detect
+- Double Team
+- Dual Wingbeat
+- Endeavor
+- Endure
+- Facade
+- Feather Dance
+- Feint
+- Fling
+- Fly
+- Focus Energy
+- Giga Impact
+- Hurricane
+- Hyper Beam
+- Liquidation
+- Low Kick
+- Low Sweep
+- Lunge
+- Mega Kick
+- Payback
+- Pounce
+- Protect
+- Psych Up
+- Quick Guard
+- Rest
+- Reversal
+- Roost
+- Sky Attack
+- Sleep Talk
+- Substitute
+- Swords Dance
+- Tailwind
+- Taunt
+- Thief
+- Throat Chop
+- U-turn
+- Upper Hand
+- Water Pulse
+- Wide Guard
+
+ASSET
+Artwork suggerito: Flamigo.png

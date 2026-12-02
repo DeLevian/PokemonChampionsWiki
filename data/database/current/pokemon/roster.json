@@ -4584,5 +4584,415 @@
       "0": "Thermal Exchange"
     },
     "championsVerified": true
+  },
+  {
+    "name": "Grumpig",
+    "dexNumber": 326,
+    "types": [
+      "Psychic"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Thick Fat",
+      "1": "Own Tempo",
+      "H": "Gluttony"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Flygon",
+    "dexNumber": 330,
+    "types": [
+      "Ground",
+      "Dragon"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Zangoose",
+    "dexNumber": 335,
+    "types": [
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Immunity",
+      "H": "Toxic Boost"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Seviper",
+    "dexNumber": 336,
+    "types": [
+      "Poison"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Shed Skin",
+      "H": "Infiltrator"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Kecleon",
+    "dexNumber": 352,
+    "types": [
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Color Change",
+      "H": "Protean"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Regirock",
+    "dexNumber": 377,
+    "types": [
+      "Rock"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Clear Body",
+      "H": "Sturdy"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Regice",
+    "dexNumber": 378,
+    "types": [
+      "Ice"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Clear Body",
+      "H": "Ice Body"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Registeel",
+    "dexNumber": 379,
+    "types": [
+      "Steel"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Clear Body",
+      "H": "Light Metal"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Latias",
+    "dexNumber": 380,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Mega Latias",
+    "dexNumber": 380,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Latios",
+    "dexNumber": 381,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Mega Latios",
+    "dexNumber": 381,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Porygon-Z",
+    "dexNumber": 474,
+    "types": [
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Adaptability",
+      "1": "Download",
+      "H": "Analytic"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Heatran",
+    "dexNumber": 485,
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Flash Fire",
+      "H": "Flame Body"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Mega Heatran",
+    "dexNumber": 485,
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Water Compaction"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Regigigas",
+    "dexNumber": 486,
+    "types": [
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Slow Start"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Cryogonal",
+    "dexNumber": 615,
+    "types": [
+      "Ice"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Levitate"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Cobalion",
+    "dexNumber": 638,
+    "types": [
+      "Steel",
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Justified"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Terrakion",
+    "dexNumber": 639,
+    "types": [
+      "Rock",
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Justified"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Virizion",
+    "dexNumber": 640,
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Justified"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Regieleki",
+    "dexNumber": 894,
+    "types": [
+      "Electric"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Transistor"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Regidrago",
+    "dexNumber": 895,
+    "types": [
+      "Dragon"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Dragon's Maw"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Grafaiai",
+    "dexNumber": 945,
+    "types": [
+      "Poison",
+      "Normal"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Unburden",
+      "1": "Poison Touch",
+      "H": "Prankster"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Flamigo",
+    "dexNumber": 973,
+    "types": [
+      "Flying",
+      "Fighting"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Scrappy",
+      "1": "Tangled Feet",
+      "H": "Costar"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Dondozo",
+    "dexNumber": 977,
+    "types": [
+      "Water"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Unaware",
+      "1": "Oblivious",
+      "H": "Water Veil"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Tatsugiri Curly",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Commander",
+      "H": "Storm Drain"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Tatsugiri Droopy",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Commander",
+      "H": "Storm Drain"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Tatsugiri Stretchy",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Base",
+    "abilities": {
+      "0": "Commander",
+      "H": "Storm Drain"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Mega Tatsugiri Curly",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Special Order"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Mega Tatsugiri Droopy",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Special Order"
+    },
+    "championsVerified": true
+  },
+  {
+    "name": "Mega Tatsugiri Stretchy",
+    "dexNumber": 978,
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "form": "Mega",
+    "abilities": {
+      "0": "Special Order"
+    },
+    "championsVerified": true
   }
 ]

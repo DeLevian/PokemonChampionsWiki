@@ -746,5 +746,53 @@
   "Terrain Extender": {
     "name": "Fissacampo",
     "description": "Se il possessore crea un terreno tramite una mossa o un’abilità, ne estende la durata di 3 turni: normalmente il terreno dura quindi 8 turni invece di 5."
+  },
+  "Adrenaline Orb": {
+    "name": "Fifasfera",
+    "description": "Data a un Pokémon, aumenta la Velocità se subisce Prepotenza."
+  },
+  "Assault Vest": {
+    "name": "Corpetto assalto",
+    "description": "Strumento da dare a un Pokémon. Questo corpetto aumenta la Difesa Speciale ma impedisce l’uso di mosse di stato."
+  },
+  "Choice Band": {
+    "name": "Bendascelta",
+    "description": "Strumento da dare a un Pokémon. Questa benda aumenta l’Attacco, ma permette l’uso di una sola mossa."
+  },
+  "Choice Specs": {
+    "name": "Lentiscelta",
+    "description": "Strumento da dare a un Pokémon. Questi occhiali aumentano l’Attacco Speciale, ma permettono l’uso di una sola mossa."
+  },
+  "Flame Orb": {
+    "name": "Fiammosfera",
+    "description": "Strumento da dare a un Pokémon. Sfera bizzarra che procura una scottatura a chi l’ha con sé in una lotta."
+  },
+  "Heatranite": {
+    "name": "Heatranita",
+    "description": "If held by a Heatran, this item allows it to Mega Evolve in battle."
+  },
+  "Latiasite": {
+    "name": "Latiasite",
+    "description": "Una delle misteriose Megapietre. Data a Latias, gli permette di megaevolversi durante la lotta."
+  },
+  "Latiosite": {
+    "name": "Latiosite",
+    "description": "Una delle misteriose Megapietre. Data a Latios, gli permette di megaevolversi durante la lotta."
+  },
+  "Mirror Herb": {
+    "name": "Foglia carbone",
+    "description": "Strumento monouso da dare a un Pokémon. Permette di fare propri gli aumenti di statistiche di un Pokémon avversario."
+  },
+  "Tatsugirinite": {
+    "name": "Tatsugirite",
+    "description": "If held by a Tatsugiri, this item allows it to Mega Evolve in battle."
+  },
+  "Toxic Orb": {
+    "name": "Tossicsfera",
+    "description": "Strumento da dare a un Pokémon. Sfera bizzarra che iperavvelena chi l’ha con sé in una lotta."
+  },
+  "Weakness Policy": {
+    "name": "Vulneropolizza",
+    "description": "Se il Pokémon viene colpito da un attacco contro cui è debole, l’Attacco e l’Attacco Speciale aumentano di molto."
   }
 }

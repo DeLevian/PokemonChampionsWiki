@@ -1,0 +1,85 @@
+INDICE FILE — POKÉMON CHAMPIONS M-D / v1.3.0
+
+01_Pokemon
+  - 01_Grumpig__Grumpig.txt
+  - 02_Flygon__Flygon.txt
+  - 03_Zangoose__Zangoose.txt
+  - 04_Seviper__Seviper.txt
+  - 05_Kecleon__Kecleon.txt
+  - 06_Regirock__Regirock.txt
+  - 07_Regice__Regice.txt
+  - 08_Registeel__Registeel.txt
+  - 09_Latias__Latias.txt
+  - 10_MegaLatias__Mega_Latias.txt
+  - 11_Latios__Latios.txt
+  - 12_MegaLatios__Mega_Latios.txt
+  - 13_Porygon_Z__Porygon_Z.txt
+  - 14_Heatran__Heatran.txt
+  - 15_MegaHeatran__Mega_Heatran.txt
+  - 16_Regigigas__Regigigas.txt
+  - 17_Cryogonal__Cryogonal.txt
+  - 18_Cobalion__Cobalion.txt
+  - 19_Terrakion__Terrakion.txt
+  - 20_Virizion__Virizion.txt
+  - 21_Regieleki__Regieleki.txt
+  - 22_Regidrago__Regidrago.txt
+  - 23_Grafaiai__Grafaiai.txt
+  - 24_Flamigo__Flamigo.txt
+  - 25_Dondozo__Dondozo.txt
+  - 26_Tatsugiri_Forma_Arcuata__Tatsugiri_Curly.txt
+  - 27_Tatsugiri_Forma_Adagiata__Tatsugiri_Droopy.txt
+  - 28_Tatsugiri_Forma_Tesa__Tatsugiri_Stretchy.txt
+  - 29_MegaTatsugiri_Forma_Arcuata__Mega_Tatsugiri_Curly.txt
+  - 30_MegaTatsugiri_Forma_Adagiata__Mega_Tatsugiri_Droopy.txt
+  - 31_MegaTatsugiri_Forma_Tesa__Mega_Tatsugiri_Stretchy.txt
+
+02_Mosse
+  - 01_Conversione__Conversion.txt
+  - 02_Conversione2__Conversion_2.txt
+  - 03_Sbriciolmano__Crush_Grip.txt
+  - 04_Ricalco__Doodle.txt
+  - 05_Dragoenergia__Dragon_Energy.txt
+  - 06_Abbagliante__Luster_Purge.txt
+  - 07_Magmaclisma__Magma_Storm.txt
+  - 08_Foschisfera__Mist_Ball.txt
+  - 09_Alta_Cucina__Order_Up.txt
+  - 10_Elettrogabbia__Thunder_Cage.txt
+  - 11_Alitogelido__Frost_Breath.txt
+  - 12_Ferrostrido__Metal_Sound.txt
+  - 13_Frana__Rock_Slide.txt
+  - 14_Stridio__Screech.txt
+  - 15_Alacciaio__Steel_Wing.txt
+
+03_Abilita
+  - 01_Cambiacolore__Color_Change.txt
+  - 02_Torre_di_Comando__Commander.txt
+  - 03_Coprotagonismo__Costar.txt
+  - 04_Download__Download.txt
+  - 05_Dragomascelle__Dragon_s_Maw.txt
+  - 06_Lentoinizio__Slow_Start.txt
+  - 07_Primascelta__Special_Order.txt
+  - 08_Acquascolo__Storm_Drain.txt
+  - 09_Velenimpeto__Toxic_Boost.txt
+  - 10_Transistor__Transistor.txt
+  - 11_Idrorinforzo__Water_Compaction.txt
+  - 12_Idrovelo__Water_Veil.txt
+  - 13_Fuocardore__Flash_Fire.txt
+  - 14_Volonta_di_Ferro__Stalwart.txt
+  - 15_Morfosintonia__Battle_Bond.txt
+
+04_Strumenti
+  - 01_Fifasfera__Adrenaline_Orb.txt
+  - 02_Corpetto_assalto__Assault_Vest.txt
+  - 03_Bendascelta__Choice_Band.txt
+  - 04_Lentiscelta__Choice_Specs.txt
+  - 05_Fiammosfera__Flame_Orb.txt
+  - 06_Heatranita__Heatranite.txt
+  - 07_Latiasite__Latiasite.txt
+  - 08_Latiosite__Latiosite.txt
+  - 09_Foglia_carbone__Mirror_Herb.txt
+  - 10_Tatsugirite__Tatsugirinite.txt
+  - 11_Tossicsfera__Toxic_Orb.txt
+  - 12_Vulneropolizza__Weakness_Policy.txt
+
+05_Altro
+  - 01_patch_1_3_0_learnset_e_bilanciamento.txt

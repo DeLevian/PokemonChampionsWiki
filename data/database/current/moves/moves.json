@@ -1686,12 +1686,13 @@
     "category": "Status",
     "description": "The user's type changes to match the original type of the move in its first move slot. Fails if the user cannot change its type, or if the type is one of the user's current types.",
     "target": "self",
-    "inChampions": false,
+    "inChampions": true,
     "championsVerified": true,
-    "power": 0,
-    "accuracy": true,
-    "pp": 30,
-    "priority": 0
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "championsChanges": "PP 30\u219220"
   },
   {
     "name": "Conversion 2",
@@ -1699,12 +1700,13 @@
     "category": "Status",
     "description": "The user's type changes to match a type that resists or is immune to the type of the last move used by the target, but not either of its current types. The determined type of the move is used rather than the original type. Fails if the target has not made a move, if the user cannot change its type, or if this move would only be able to select one of the user's current types.",
     "target": "normal",
-    "inChampions": false,
+    "inChampions": true,
     "championsVerified": true,
-    "power": 0,
-    "accuracy": true,
-    "pp": 30,
-    "priority": 0
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "championsChanges": "PP 30\u219220"
   },
   {
     "name": "Copycat",
@@ -1915,12 +1917,13 @@
     "category": "Physical",
     "description": "Power is equal to 120 * (target's current HP / target's maximum HP), rounded half down, but not less than 1.",
     "target": "normal",
-    "inChampions": false,
+    "inChampions": true,
     "championsVerified": true,
-    "power": 0,
+    "power": 120,
     "accuracy": 100,
-    "pp": 5,
-    "priority": 0
+    "pp": 8,
+    "priority": 0,
+    "championsChanges": "PP 5\u21928"
   },
   {
     "name": "Curse",
@@ -2200,12 +2203,13 @@
     "category": "Status",
     "description": "The user and its ally's Abilities change to match the target's Ability. Does not change Ability if the user's or its ally's is As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Multitype, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Tera Shift, Zen Mode, Zero to Hero, or already matches the target. Fails if both the user and its ally's Ability already matches the target, or if the target's Ability is As One, Battle Bond, Comatose, Commander, Disguise, Embody Aspect, Flower Gift, Forecast, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Poison Puppeteer, Power Construct, Power of Alchemy, Protosynthesis, Quark Drive, Receiver, RKS System, Schooling, Shields Down, Stance Change, Tera Shell, Tera Shift, Teraform Zero, Trace, Wonder Guard, Zen Mode, or Zero to Hero.",
     "target": "adjacentFoe",
-    "inChampions": false,
+    "inChampions": true,
     "championsVerified": true,
-    "power": 0,
+    "power": null,
     "accuracy": 100,
-    "pp": 10,
-    "priority": 0
+    "pp": 12,
+    "priority": 0,
+    "championsChanges": "PP 10\u219212"
   },
   {
     "name": "Doom Desire",
@@ -2415,12 +2419,13 @@
     "category": "Special",
     "description": "Power is equal to (user's current HP * 150 / user's maximum HP), rounded down, but not less than 1.",
     "target": "allAdjacentFoes",
-    "inChampions": false,
+    "inChampions": true,
     "championsVerified": true,
     "power": 150,
     "accuracy": 100,
-    "pp": 5,
-    "priority": 0
+    "pp": 8,
+    "priority": 0,
+    "championsChanges": "PP 5\u21928"
   },
   {
     "name": "Dragon Hammer",
@@ -3745,10 +3750,10 @@
     "inChampions": true,
     "championsVerified": true,
     "power": 60,
-    "accuracy": 90,
+    "accuracy": 100,
     "pp": 12,
-    "championsChanges": "PP 10\u219212",
-    "priority": 0
+    "priority": 0,
+    "championsChanges": "Acc 90\u2192100, PP 10\u219212"
   },
   {
     "name": "Frustration",
@@ -6257,12 +6262,13 @@
     "category": "Special",
     "description": "Has a 50% chance to lower the target's Special Defense by 1 stage.",
     "target": "normal",
-    "inChampions": false,
+    "inChampions": true,
     "championsVerified": true,
     "power": 95,
     "accuracy": 100,
-    "pp": 5,
-    "priority": 0
+    "pp": 8,
+    "priority": 0,
+    "championsChanges": "PP 5\u21928"
   },
   {
     "name": "Mach Punch",
@@ -6350,12 +6356,13 @@
     "category": "Special",
     "description": "Prevents the target from switching for four or five turns (seven turns if the user is holding Grip Claw). Causes damage to the target equal to 1/8 of its maximum HP (1/6 if the user is holding Binding Band), rounded down, at the end of each turn during effect. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Shed Tail, Teleport, U-turn, or Volt Switch. The effect ends if either the user or the target leaves the field, or if the target uses Mortal Spin, Rapid Spin, or Substitute successfully. This effect is not stackable or reset by using this or another binding move.",
     "target": "normal",
-    "inChampions": false,
+    "inChampions": true,
     "championsVerified": true,
     "power": 100,
     "accuracy": 75,
-    "pp": 5,
-    "priority": 0
+    "pp": 8,
+    "priority": 0,
+    "championsChanges": "PP 5\u21928"
   },
   {
     "name": "Magnet Bomb",
@@ -6606,11 +6613,11 @@
     "target": "normal",
     "inChampions": true,
     "championsVerified": true,
-    "power": 0,
-    "accuracy": 85,
+    "power": null,
+    "accuracy": 100,
     "pp": 20,
-    "championsChanges": "PP 40\u219220",
-    "priority": 0
+    "priority": 0,
+    "championsChanges": "Acc 85\u2192100, PP 40\u219220"
   },
   {
     "name": "Meteor Assault",
@@ -6817,12 +6824,13 @@
     "category": "Special",
     "description": "Has a 50% chance to lower the target's Special Attack by 1 stage.",
     "target": "normal",
-    "inChampions": false,
+    "inChampions": true,
     "championsVerified": true,
     "power": 95,
     "accuracy": 100,
-    "pp": 5,
-    "priority": 0
+    "pp": 8,
+    "priority": 0,
+    "championsChanges": "PP 5\u21928"
   },
   {
     "name": "Misty Explosion",
@@ -7313,12 +7321,13 @@
     "category": "Physical",
     "description": "If an ally Tatsugiri has activated its Commander Ability, this move raises the user's Attack by 1 stage if the Tatsugiri is Curly Form, Defense by 1 stage if Droopy Form, or Speed by 1 stage if Stretchy Form. The effect happens even if the Tatsugiri that activated the effect has since fainted.",
     "target": "normal",
-    "inChampions": false,
+    "inChampions": true,
     "championsVerified": true,
     "power": 80,
     "accuracy": 100,
-    "pp": 10,
-    "priority": 0
+    "pp": 12,
+    "priority": 0,
+    "championsChanges": "PP 10\u219212"
   },
   {
     "name": "Origin Pulse",
@@ -8652,15 +8661,15 @@
     "name": "Rock Slide",
     "type": "Rock",
     "category": "Physical",
-    "description": "Has a 30% chance to make the target flinch.",
+    "description": "Has a 20% chance to make the target flinch.",
     "target": "allAdjacentFoes",
     "inChampions": true,
     "championsVerified": true,
     "power": 75,
-    "accuracy": 90,
+    "accuracy": 95,
     "pp": 12,
-    "championsChanges": "PP 10\u219212",
-    "priority": 0
+    "priority": 0,
+    "championsChanges": "Acc 90\u219295, Flinch 30%\u219220%, PP 10\u219212"
   },
   {
     "name": "Rock Smash",
@@ -9008,11 +9017,11 @@
     "target": "normal",
     "inChampions": true,
     "championsVerified": true,
-    "power": 0,
-    "accuracy": 85,
+    "power": null,
+    "accuracy": 100,
     "pp": 20,
-    "championsChanges": "PP 40\u219220",
-    "priority": 0
+    "priority": 0,
+    "championsChanges": "Acc 85\u2192100, PP 40\u219220"
   },
   {
     "name": "Searing Shot",
@@ -10193,10 +10202,10 @@
     "inChampions": true,
     "championsVerified": true,
     "power": 70,
-    "accuracy": 90,
+    "accuracy": 100,
     "pp": 20,
-    "championsChanges": "PP 25\u219220",
-    "priority": 0
+    "priority": 0,
+    "championsChanges": "Acc 90\u2192100, PP 25\u219220"
   },
   {
     "name": "Sticky Web",
@@ -11054,12 +11063,13 @@
     "category": "Special",
     "description": "Prevents the target from switching for four or five turns (seven turns if the user is holding Grip Claw). Causes damage to the target equal to 1/8 of its maximum HP (1/6 if the user is holding Binding Band), rounded down, at the end of each turn during effect. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Shed Tail, Teleport, U-turn, or Volt Switch. The effect ends if either the user or the target leaves the field, or if the target uses Mortal Spin, Rapid Spin, or Substitute successfully. This effect is not stackable or reset by using this or another binding move.",
     "target": "normal",
-    "inChampions": false,
+    "inChampions": true,
     "championsVerified": true,
     "power": 80,
     "accuracy": 90,
-    "pp": 15,
-    "priority": 0
+    "pp": 16,
+    "priority": 0,
+    "championsChanges": "PP 15\u219216"
   },
   {
     "name": "Thunder Fang",

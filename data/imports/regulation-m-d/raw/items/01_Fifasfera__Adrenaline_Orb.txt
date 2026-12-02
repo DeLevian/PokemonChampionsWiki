@@ -1,0 +1,12 @@
+POKÉMON CHAMPIONS — STRUMENTO (M-D / v1.3.0)
+Nome italiano: Fifasfera
+Nome inglese canonico: Adrenaline Orb
+Categoria: Strumento tenuto
+Disponibile in Champions: true
+Consumabile: true
+Descrizione inglese: Raises holder's Speed by 1 stage if it gets affected by Intimidate. Single use.
+Descrizione italiana: Data a un Pokémon, aumenta la Velocità se subisce Prepotenza.
+Sprite: adrenaline-orb.png
+
+NOTE
+- Nessuna.

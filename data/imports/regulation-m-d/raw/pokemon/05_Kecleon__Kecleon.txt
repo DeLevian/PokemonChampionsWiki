@@ -1,0 +1,84 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Kecleon
+Nome inglese canonico: Kecleon
+Numero Pokédex: 352
+Forma: Base
+
+TIPI
+- Normal
+
+STATISTICHE BASE
+HP: 60
+Attack: 90
+Defense: 70
+Special Attack: 60
+Special Defense: 120
+Speed: 40
+Total: 440
+
+ABILITÀ
+- Slot 0: Color Change
+- Slot H: Protean
+
+LEARNSET (58 mosse)
+- Aerial Ace
+- Ancient Power
+- Attract
+- Bind
+- Blizzard
+- Body Slam
+- Brick Break
+- Charge Beam
+- Dig
+- Drain Punch
+- Endure
+- Facade
+- Fake Out
+- Feint
+- Fire Blast
+- Fire Punch
+- First Impression
+- Flamethrower
+- Fling
+- Foul Play
+- Grass Knot
+- Ice Beam
+- Ice Punch
+- Icy Wind
+- Iron Tail
+- Knock Off
+- Low Kick
+- Mega Kick
+- Nasty Plot
+- Power Whip
+- Protect
+- Rain Dance
+- Rest
+- Rock Slide
+- Rock Tomb
+- Round
+- Scale Shot
+- Screech
+- Shadow Ball
+- Shadow Claw
+- Shadow Sneak
+- Skill Swap
+- Slash
+- Sleep Talk
+- Snore
+- Solar Beam
+- Stealth Rock
+- Substitute
+- Sucker Punch
+- Sunny Day
+- Thief
+- Thunder
+- Thunder Punch
+- Thunder Wave
+- Thunderbolt
+- Trick
+- Trick Room
+- Wonder Room
+
+ASSET
+Artwork suggerito: Kecleon.png

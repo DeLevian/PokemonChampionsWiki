@@ -1,0 +1,58 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: MegaTatsugiri (Forma Arcuata)
+Nome inglese canonico: Mega Tatsugiri Curly
+Numero Pokédex: 978
+Forma: Mega
+
+TIPI
+- Dragon
+- Water
+
+STATISTICHE BASE
+HP: 68
+Attack: 65
+Defense: 90
+Special Attack: 135
+Special Defense: 125
+Speed: 92
+Total: 575
+
+ABILITÀ
+- Slot 0: Special Order
+
+LEARNSET (32 mosse)
+- Baton Pass
+- Chilling Water
+- Counter
+- Draco Meteor
+- Dragon Cheer
+- Dragon Dance
+- Dragon Pulse
+- Endure
+- Facade
+- Giga Impact
+- Helping Hand
+- Hydro Pump
+- Hyper Beam
+- Icy Wind
+- Lunge
+- Memento
+- Mirror Coat
+- Muddy Water
+- Nasty Plot
+- Outrage
+- Protect
+- Rain Dance
+- Rapid Spin
+- Rest
+- Sleep Talk
+- Soak
+- Substitute
+- Surf
+- Taunt
+- Triple Axel
+- Water Pulse
+- Whirlpool
+
+ASSET
+Artwork suggerito: Tatsugiri Curly Mega.png

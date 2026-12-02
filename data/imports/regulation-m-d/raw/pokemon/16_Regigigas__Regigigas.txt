@@ -1,0 +1,80 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Regigigas
+Nome inglese canonico: Regigigas
+Numero Pokédex: 486
+Forma: Base
+
+TIPI
+- Normal
+
+STATISTICHE BASE
+HP: 110
+Attack: 160
+Defense: 110
+Special Attack: 80
+Special Defense: 110
+Speed: 100
+Total: 670
+
+ABILITÀ
+- Slot 0: Slow Start
+
+LEARNSET (55 mosse)
+- Avalanche
+- Body Press
+- Body Slam
+- Brick Break
+- Bulldoze
+- Confuse Ray
+- Crush Grip
+- Darkest Lariat
+- Double-Edge
+- Drain Punch
+- Earth Power
+- Earthquake
+- Endure
+- Facade
+- Fire Punch
+- Fling
+- Focus Blast
+- Focus Punch
+- Giga Impact
+- Gravity
+- Hammer Arm
+- Hard Press
+- Heat Crash
+- Heavy Slam
+- High Horsepower
+- Hyper Beam
+- Ice Punch
+- Icy Wind
+- Iron Head
+- Knock Off
+- Mega Kick
+- Payback
+- Protect
+- Psych Up
+- Rain Dance
+- Rest
+- Rock Slide
+- Rock Tomb
+- Round
+- Safeguard
+- Sleep Talk
+- Smack Down
+- Snore
+- Stomping Tantrum
+- Stone Edge
+- Substitute
+- Sunny Day
+- Superpower
+- Terrain Pulse
+- Thunder
+- Thunder Punch
+- Thunder Wave
+- Thunderbolt
+- Wide Guard
+- Zen Headbutt
+
+ASSET
+Artwork suggerito: Regigigas.png

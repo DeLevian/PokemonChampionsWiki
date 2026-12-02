@@ -1,0 +1,104 @@
+POKÉMON CHAMPIONS — REGOLAMENTO M-D
+Nome italiano: Flygon
+Nome inglese canonico: Flygon
+Numero Pokédex: 330
+Forma: Base
+
+TIPI
+- Ground
+- Dragon
+
+STATISTICHE BASE
+HP: 80
+Attack: 100
+Defense: 80
+Special Attack: 80
+Special Defense: 80
+Speed: 100
+Total: 520
+
+ABILITÀ
+- Slot 0: Levitate
+
+LEARNSET (78 mosse)
+- Aerial Ace
+- Agility
+- Air Cutter
+- Air Slash
+- Alluring Voice
+- Attract
+- Bite
+- Body Slam
+- Boomburst
+- Breaking Swipe
+- Brutal Swing
+- Bug Bite
+- Bug Buzz
+- Bulldoze
+- Crunch
+- Dig
+- Double-Edge
+- Draco Meteor
+- Dragon Cheer
+- Dragon Claw
+- Dragon Dance
+- Dragon Pulse
+- Dragon Rush
+- Dragon Tail
+- Dual Wingbeat
+- Earth Power
+- Earthquake
+- Endure
+- Facade
+- Feint
+- Fire Blast
+- Fire Punch
+- Fire Spin
+- First Impression
+- Fissure
+- Flail
+- Flamethrower
+- Fly
+- Focus Energy
+- Giga Drain
+- Giga Impact
+- Heat Wave
+- Helping Hand
+- Hyper Beam
+- Iron Tail
+- Mega Kick
+- Mud Shot
+- Mud-Slap
+- Outrage
+- Protect
+- Psychic Noise
+- Quick Attack
+- Rest
+- Rock Slide
+- Rock Tomb
+- Roost
+- Round
+- Sand Tomb
+- Sandstorm
+- Scale Shot
+- Scorching Sands
+- Screech
+- Sleep Talk
+- Snore
+- Solar Beam
+- Stealth Rock
+- Steel Wing
+- Stone Edge
+- Struggle Bug
+- Substitute
+- Sunny Day
+- Superpower
+- Tailwind
+- Throat Chop
+- Thunder Punch
+- U-turn
+- Uproar
+- Vacuum Wave
+
+ASSET
+Artwork suggerito: Flygon.png

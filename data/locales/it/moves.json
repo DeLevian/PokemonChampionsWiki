@@ -301,7 +301,7 @@
   },
   "Rock Slide": {
     "name": "Frana",
-    "description": "Il Pokémon ha il 30% di probabilità di far tentennare il bersaglio."
+    "description": "Il Pokémon ha il 20% di probabilità di far tentennare il bersaglio."
   },
   "Tri Attack": {
     "name": "Tripletta",
@@ -1796,7 +1796,7 @@
     "description": "Infligge danni normali senza effetti aggiuntivi."
   },
   "Dragon Energy": {
-    "name": "Dragon Energy",
+    "name": "Dragoenergia",
     "description": "Infligge danni normali senza effetti aggiuntivi."
   },
   "Freezing Glare": {
@@ -1908,7 +1908,7 @@
     "description": "Il Pokémon riduce di 2 gradi la Difesa Speciale del bersaglio."
   },
   "Order Up": {
-    "name": "Order Up",
+    "name": "Alta Cucina",
     "description": "Se il Pokémon ha un Tatsugiri in bocca, questa mossa aumenta una sua statistica in base alla forma di Tatsugiri."
   },
   "Jet Punch": {
@@ -2166,5 +2166,37 @@
   "Topsy-Turvy": {
     "name": "Sottosopra",
     "description": "Inverte tutte le modifiche alle statistiche del bersaglio. Fallisce se le sue statistiche non sono state modificate."
+  },
+  "Conversion": {
+    "name": "Conversione",
+    "description": "Il tipo del Pokémon muta in quello della prima mossa nella lista delle sue mosse."
+  },
+  "Conversion 2": {
+    "name": "Conversione2",
+    "description": "Il Pokémon cambia tipo per rendersi resistente al tipo dell’ultima mossa usata dal bersaglio."
+  },
+  "Crush Grip": {
+    "name": "Sbriciolmano",
+    "description": "Il Pokémon stringe il bersaglio con grande forza. Più PS rimangono al bersaglio, maggiore è la potenza della mossa."
+  },
+  "Doodle": {
+    "name": "Ricalco",
+    "description": "Il Pokémon cattura l’essenza del bersaglio con un ricalco, copiandone l’abilità e applicandola a se stesso e ai suoi alleati."
+  },
+  "Luster Purge": {
+    "name": "Abbagliante",
+    "description": "Il Pokémon sprigiona una luce abbagliante che può anche ridurre la Difesa Speciale del bersaglio."
+  },
+  "Magma Storm": {
+    "name": "Magmaclisma",
+    "description": "Il Pokémon genera ai piedi del bersaglio un turbine di intense fiamme che continua a infliggere danni agli avversari che si trovano al suo interno."
+  },
+  "Mist Ball": {
+    "name": "Foschisfera",
+    "description": "Il Pokémon attacca avvolgendo il bersaglio in una sfera di nebbia. Può anche ridurne l’Attacco Speciale."
+  },
+  "Thunder Cage": {
+    "name": "Elettrogabbia",
+    "description": "Il Pokémon attacca il bersaglio imprigionandolo in una gabbia di elettricità, che sprigiona corrente per quattro o cinque turni."
   }
 }
